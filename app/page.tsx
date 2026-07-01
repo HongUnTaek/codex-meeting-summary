@@ -13,6 +13,7 @@ type UploadedFile = {
 
 const acceptedExtensions = [".txt", ".md", ".mp4", ".m4a"];
 const textExtensions = [".txt", ".md"];
+const lastUpdated = "2026-07-01";
 
 function getExtension(fileName: string) {
   const dotIndex = fileName.lastIndexOf(".");
@@ -237,6 +238,7 @@ export default function Home() {
 
   return (
     <main className="page-shell">
+      <div className="last-updated">최종수정일 {lastUpdated}</div>
       <section className="intro-section">
         <div>
           <p className="eyebrow">Frontend Meeting Analyzer</p>
